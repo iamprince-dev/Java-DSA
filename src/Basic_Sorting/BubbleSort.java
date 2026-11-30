@@ -17,27 +17,29 @@ public class BubbleSort {
 		
 		print(arr);
 		
-//		for(int i=0;i<n-1;i++) {
-//	
-//			for(int j=0;j<n-1-i;j++) {
-//				if(arr[j]>arr[j+1]) {
-//					int temp=arr[j];
-//					arr[j]=arr[1+j];
-//					arr[j+1]=temp;
-//				
-//				}
-//			}
-//
-//		}
+		for(int i=0;i<n-1;i++) {
+	
+			for(int j=0;j<n-1-i;j++) {
+				if(arr[j]>arr[j+1]) {
+					int temp=arr[j];
+					arr[j]=arr[1+j];
+					arr[j+1]=temp;
+				
+				}
+			}
+
+		}
 
 		
-			
+		
+		
+		
 		// Bubble sort optimised
 		
 		for(int i=0;i<n-1;i++) {
 			int swap=0;
 			for(int j=0;j<n-1-i;j++) {
-				if(arr[j]< arr[j+1]) {
+				if(arr[j]>arr[j+1]) {
 					int temp=arr[j];
 					arr[j]=arr[1+j];
 					arr[j+1]=temp;

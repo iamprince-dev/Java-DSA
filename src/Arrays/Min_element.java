@@ -14,9 +14,11 @@ public class Min_element {
 	}
 	int min =arr[0];
 	for(int i=0;i<n;i++) {
-		if(arr[i]<min) {
-			min=arr[i];
-		}
+//		if(arr[i]<min) {
+//			min=arr[i];
+//		}
+		if(min>arr[i]) min=arr[i];
+
 	}
 	System.out.println( "Min elemnt: "+min);
 }

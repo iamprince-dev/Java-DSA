@@ -16,7 +16,7 @@ public class RemoveDuplicates {
 		 for(int i=0;i<n-1;i++) {
 			 if(arr[i]!=arr[i+1]) count++;
 		 }
-		 System.out.println(count);
+		 System.out.println(j);
 		for(int ele:arr) {
 			System.out.print(ele+" ");
 		}
