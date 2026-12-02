@@ -8,9 +8,11 @@ public class Min_element {
 		int []arr= {7,10,4,3,20,15};
 		int n=arr.length;
 
-	int min =arr[0];
-	int min2=arr[0];
-	int min3=arr[0];
+	int min =Integer.MAX_VALUE;
+	int min2=Integer.MAX_VALUE;
+
+	int min3=Integer.MAX_VALUE;
+
 	for(int i=0;i<n;i++) {
 //		if(arr[i]<min) {i
 //			min=arr[i];
@@ -18,12 +20,14 @@ public class Min_element {
 		if(min>arr[i]) min=arr[i];
 	}
 		for(int i=0;i<n;i++) {
-			if(min2>arr[i]&& arr[i]!=min) min2=arr[i];
+			if(arr[i] > min && arr[i] < min2)
+		        min2 = arr[i];
 				
         
 	}
 		for(int i=0;i<n;i++) {
-			if(min3>arr[i]&& arr[i]!=min2) min3=arr[i];
+			if(arr[i] > min2 && arr[i] < min3)
+		        min3 = arr[i];
 				
         
 	}
