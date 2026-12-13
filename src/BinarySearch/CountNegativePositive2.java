@@ -4,7 +4,7 @@ public class CountNegativePositive2 {
 
     public static void main(String[] args) {
 
-        int[] arr = {-3,-2,-1,0,0,1,2,3};
+        int[] arr = {-5,-4,-3,-2,-1,0,0,1,2,3,4};
 
         int n = arr.length;
 
