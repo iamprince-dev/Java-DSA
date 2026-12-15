@@ -16,6 +16,8 @@ public class FloorSqrt {
 		else if(mid*mid > n) hi=mid-1;
 		else lo=mid+1;
 	}
-	System.out.println(hi);
+		System.out.println();
+		System.out.println(hi);
+
 }
 }
