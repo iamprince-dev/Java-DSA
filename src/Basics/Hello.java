@@ -18,11 +18,7 @@ public class Hello {
 	    int sec = n % 60 ;
 		 
 		
-	    System.out.println("hours :"+hr);
-		System.out.println("minutes :"+min);
-		System.out.println("seconds :"+sec);
-
-		
+	   		
 
 		
 			}
